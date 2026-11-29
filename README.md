@@ -20,7 +20,11 @@ I'm currently looking for a **Werkstudent position in IT** in Hannover (English 
 - Using LLM APIs to build small AI tools on top of data
 
 ## 🗂️ Projects
-*Coming soon. Follow along as I build them!*
+### 📚 [AI Study Helper](https://github.com/amirajnh/ai-study-helper)
+Upload a lecture PDF and get **summaries**, **quiz questions** and a **Q&A chat** with page references. Runs 100% locally with Ollama.
+`Python` `RAG` `Ollama` `Embeddings` `Streamlit` `pytest` `GitHub Actions`
+
+*More projects coming soon!*
 
 ## 🌍 Languages
 Arabic · French · German (C1) · English
