@@ -11,7 +11,7 @@ I'm currently looking for a **Werkstudent position in IT** in Hannover (English 
 ## 🛠️ Skills
 | Area | Tools |
 |------|-------|
-| Languages | Python, SQL, Java, HTML/CSS |
+| Languages | Python, SQL, Java, HTML/CSS  C |
 | Data | SQL, relational database design (EER, normalization), data analysis |
 | CS foundations | Database systems, compilers & programming languages, operating systems, HCI |
 
