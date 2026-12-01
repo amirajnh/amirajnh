@@ -6,7 +6,7 @@ I'm currently looking for a **Werkstudent position in IT** in Hannover (English 
 ## 🔭 What I'm doing right now
 - 💻 Frontend developer in a university software project with an industry partner
 - 📊 Working on the **Google Data Analytics Professional Certificate**
-- 🤖 Building my  data + AI projects here on GitHub
+- 🤖 Building my projects here on GitHub
 
 ## 🛠️ Skills
 | Area | Tools |
